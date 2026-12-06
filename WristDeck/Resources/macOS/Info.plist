@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSMotionUsageDescription</key>
+	<string>WristDeck reads head motion from your connected headphones to recognise the head gestures you enable. Motion data is processed on this Mac and never leaves it.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>WristDeck listens on your local network so your paired Apple Watch can send controller input to this Mac.</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+</dict>
+</plist>

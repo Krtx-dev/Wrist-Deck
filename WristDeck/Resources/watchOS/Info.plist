@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>WKApplication</key>
+	<true/>
+	<key>WKWatchOnly</key>
+	<true/>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<!-- Narrow exception: permits plain HTTP only to local-network destinations
+		     (IP literals, .local and unqualified names). All requests are authenticated
+		     with HMAC-SHA256; see Documentation/Security.md. -->
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>WristDeck connects to your Mac on the local network to send controller input.</string>
+	<key>NSMotionUsageDescription</key>
+	<string>WristDeck uses wrist motion for the optional motion pointer and wrist gestures.</string>
+</dict>
+</plist>
