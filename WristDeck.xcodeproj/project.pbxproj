@@ -1,0 +1,495 @@
+// !$*UTF8*$!
+{
+	"archiveVersion" = "1";
+	"classes" = {
+	};
+	"objectVersion" = "77";
+	"objects" = {
+		"A46A1BCE0B67C45BEC8F435B" = {
+			"isa" = "XCLocalSwiftPackageReference";
+			"relativePath" = "Packages/WristDeckCore";
+		};
+		"0509FDAF656C6AED6F60F75F" = {
+			"isa" = "PBXFileSystemSynchronizedRootGroup";
+			"path" = "Apps/Shared";
+			"name" = "Shared";
+			"sourceTree" = "<group>";
+		};
+		"5921BB7C0C6D687EEA592404" = {
+			"isa" = "PBXFileSystemSynchronizedRootGroup";
+			"path" = "Apps/Mac";
+			"name" = "Mac";
+			"sourceTree" = "<group>";
+		};
+		"9A2E770F0C8DD25DF8E842EC" = {
+			"isa" = "PBXFileReference";
+			"explicitFileType" = "wrapper.application";
+			"includeInIndex" = "0";
+			"path" = "WristDeck.app";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		"B3163B5D4C50981267D0DACA" = {
+			"isa" = "XCSwiftPackageProductDependency";
+			"productName" = "WristDeckCore";
+		};
+		"57DF0D16276B75E52DB42F22" = {
+			"isa" = "PBXBuildFile";
+			"productRef" = "B3163B5D4C50981267D0DACA";
+		};
+		"A9A624D36AB11D7B8F486F28" = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"C1078AA32493829C47B63133" = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+				"57DF0D16276B75E52DB42F22",
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"5A9A4F72C0A807B2B7480ACE" = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"CFC3F3572C638CDB0F8C83B9" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Debug";
+			"buildSettings" = {
+				"SDKROOT" = "macosx";
+				"PRODUCT_NAME" = "WristDeck";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "dev.krtx.wristdeck.mac";
+				"INFOPLIST_FILE" = "Config/Mac-Info.plist";
+				"CODE_SIGN_ENTITLEMENTS" = "Config/Mac.entitlements";
+				"CODE_SIGN_STYLE" = "Manual";
+				"CODE_SIGN_IDENTITY" = "Apple Development";
+				"PROVISIONING_PROFILE_SPECIFIER" = "";
+				"CODE_SIGN_INJECT_BASE_ENTITLEMENTS[config=Release]" = "NO";
+				"ENABLE_HARDENED_RUNTIME" = "YES";
+				"COMBINE_HIDPI_IMAGES" = "YES";
+				"LD_RUNPATH_SEARCH_PATHS" = "$(inherited) @executable_path/../Frameworks";
+			};
+		};
+		"1E3C8613EE4D2608960475E1" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Release";
+			"buildSettings" = {
+				"SDKROOT" = "macosx";
+				"PRODUCT_NAME" = "WristDeck";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "dev.krtx.wristdeck.mac";
+				"INFOPLIST_FILE" = "Config/Mac-Info.plist";
+				"CODE_SIGN_ENTITLEMENTS" = "Config/Mac.entitlements";
+				"CODE_SIGN_STYLE" = "Manual";
+				"CODE_SIGN_IDENTITY" = "Apple Development";
+				"PROVISIONING_PROFILE_SPECIFIER" = "";
+				"CODE_SIGN_INJECT_BASE_ENTITLEMENTS[config=Release]" = "NO";
+				"ENABLE_HARDENED_RUNTIME" = "YES";
+				"COMBINE_HIDPI_IMAGES" = "YES";
+				"LD_RUNPATH_SEARCH_PATHS" = "$(inherited) @executable_path/../Frameworks";
+			};
+		};
+		"2D3DC1CA2BF4D07B28FCADD8" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = (
+				"CFC3F3572C638CDB0F8C83B9",
+				"1E3C8613EE4D2608960475E1",
+			);
+			"defaultConfigurationIsVisible" = "0";
+			"defaultConfigurationName" = "Release";
+		};
+		"A0957362653F6409B60D18B5" = {
+			"isa" = "PBXNativeTarget";
+			"name" = "WristDeckMac";
+			"productName" = "WristDeckMac";
+			"productType" = "com.apple.product-type.application";
+			"productReference" = "9A2E770F0C8DD25DF8E842EC";
+			"buildConfigurationList" = "2D3DC1CA2BF4D07B28FCADD8";
+			"buildPhases" = (
+				"A9A624D36AB11D7B8F486F28",
+				"C1078AA32493829C47B63133",
+				"5A9A4F72C0A807B2B7480ACE",
+			);
+			"buildRules" = (
+			);
+			"dependencies" = (
+			);
+			"fileSystemSynchronizedGroups" = (
+				"5921BB7C0C6D687EEA592404",
+				"0509FDAF656C6AED6F60F75F",
+			);
+			"packageProductDependencies" = (
+				"B3163B5D4C50981267D0DACA",
+			);
+		};
+		"02DE9BF4D26E8A2AAE5E3474" = {
+			"isa" = "PBXFileSystemSynchronizedRootGroup";
+			"path" = "Apps/Watch";
+			"name" = "Watch";
+			"sourceTree" = "<group>";
+		};
+		"DFD0455F184CC399BD22B31D" = {
+			"isa" = "PBXFileReference";
+			"explicitFileType" = "wrapper.application";
+			"includeInIndex" = "0";
+			"path" = "WristDeckWatch.app";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		"432835B10E8D4FD575E71405" = {
+			"isa" = "XCSwiftPackageProductDependency";
+			"productName" = "WristDeckCore";
+		};
+		"087539428B68BE6A1B7C2E35" = {
+			"isa" = "PBXBuildFile";
+			"productRef" = "432835B10E8D4FD575E71405";
+		};
+		"84DBBB49C6AFC684AE6408DE" = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"4BDAA5D3BB1DDBA6C35EC0D2" = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+				"087539428B68BE6A1B7C2E35",
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"5EADFEE7BB911EFA20F685A7" = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"BC5E3FDAE2E9F66E9529521E" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Debug";
+			"buildSettings" = {
+				"SDKROOT" = "watchos";
+				"SUPPORTED_PLATFORMS" = "watchos watchsimulator";
+				"TARGETED_DEVICE_FAMILY" = "4";
+				"PRODUCT_NAME" = "WristDeckWatch";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "dev.krtx.wristdeck.ios.watchkitapp";
+				"INFOPLIST_FILE" = "Config/Watch-Info.plist";
+				"CODE_SIGN_ENTITLEMENTS" = "Config/Watch.entitlements";
+				"INFOPLIST_KEY_WKCompanionAppBundleIdentifier" = "dev.krtx.wristdeck.ios";
+				"INFOPLIST_KEY_CFBundleDisplayName" = "WristDeck";
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations" = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				"SKIP_INSTALL" = "YES";
+				"LD_RUNPATH_SEARCH_PATHS" = "$(inherited) @executable_path/Frameworks";
+			};
+		};
+		"B18E4DA016BF4F07EE7B3E20" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Release";
+			"buildSettings" = {
+				"SDKROOT" = "watchos";
+				"SUPPORTED_PLATFORMS" = "watchos watchsimulator";
+				"TARGETED_DEVICE_FAMILY" = "4";
+				"PRODUCT_NAME" = "WristDeckWatch";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "dev.krtx.wristdeck.ios.watchkitapp";
+				"INFOPLIST_FILE" = "Config/Watch-Info.plist";
+				"CODE_SIGN_ENTITLEMENTS" = "Config/Watch.entitlements";
+				"INFOPLIST_KEY_WKCompanionAppBundleIdentifier" = "dev.krtx.wristdeck.ios";
+				"INFOPLIST_KEY_CFBundleDisplayName" = "WristDeck";
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations" = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				"SKIP_INSTALL" = "YES";
+				"LD_RUNPATH_SEARCH_PATHS" = "$(inherited) @executable_path/Frameworks";
+			};
+		};
+		"8FCDCEDDE9775434CB343E70" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = (
+				"BC5E3FDAE2E9F66E9529521E",
+				"B18E4DA016BF4F07EE7B3E20",
+			);
+			"defaultConfigurationIsVisible" = "0";
+			"defaultConfigurationName" = "Release";
+		};
+		"866C937017F9E72B38C02DBE" = {
+			"isa" = "PBXNativeTarget";
+			"name" = "WristDeckWatch";
+			"productName" = "WristDeckWatch";
+			"productType" = "com.apple.product-type.application";
+			"productReference" = "DFD0455F184CC399BD22B31D";
+			"buildConfigurationList" = "8FCDCEDDE9775434CB343E70";
+			"buildPhases" = (
+				"84DBBB49C6AFC684AE6408DE",
+				"4BDAA5D3BB1DDBA6C35EC0D2",
+				"5EADFEE7BB911EFA20F685A7",
+			);
+			"buildRules" = (
+			);
+			"dependencies" = (
+			);
+			"fileSystemSynchronizedGroups" = (
+				"02DE9BF4D26E8A2AAE5E3474",
+				"0509FDAF656C6AED6F60F75F",
+			);
+			"packageProductDependencies" = (
+				"432835B10E8D4FD575E71405",
+			);
+		};
+		"431387EB7262E1CFC79B125E" = {
+			"isa" = "PBXContainerItemProxy";
+			"containerPortal" = "46F86FAA6BBF9AC94A7E4595";
+			"proxyType" = "1";
+			"remoteGlobalIDString" = "866C937017F9E72B38C02DBE";
+			"remoteInfo" = "WristDeckWatch";
+		};
+		"2254342BECCEAFBD04538E0A" = {
+			"isa" = "PBXTargetDependency";
+			"target" = "866C937017F9E72B38C02DBE";
+			"targetProxy" = "431387EB7262E1CFC79B125E";
+		};
+		"20F1E364E7E2AD4260275890" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "DFD0455F184CC399BD22B31D";
+			"settings" = {
+				"ATTRIBUTES" = (
+					"RemoveHeadersOnCopy",
+				);
+			};
+		};
+		"269605D45C104F12CBCDC8FB" = {
+			"isa" = "PBXCopyFilesBuildPhase";
+			"name" = "Embed Watch Content";
+			"buildActionMask" = "2147483647";
+			"dstPath" = "$(CONTENTS_FOLDER_PATH)/Watch";
+			"dstSubfolderSpec" = "16";
+			"files" = (
+				"20F1E364E7E2AD4260275890",
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"EA1B39B9EC1E0969521BC7DB" = {
+			"isa" = "PBXFileSystemSynchronizedRootGroup";
+			"path" = "Apps/iPhone";
+			"name" = "iPhone";
+			"sourceTree" = "<group>";
+		};
+		"BD9E9CD632BD6E61943540DB" = {
+			"isa" = "PBXFileReference";
+			"explicitFileType" = "wrapper.application";
+			"includeInIndex" = "0";
+			"path" = "WristDeck-iOS.app";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		"8BE638D43B4211A43DC99BA2" = {
+			"isa" = "XCSwiftPackageProductDependency";
+			"productName" = "WristDeckCore";
+		};
+		"E0251D14EEC70748C0D99CA2" = {
+			"isa" = "PBXBuildFile";
+			"productRef" = "8BE638D43B4211A43DC99BA2";
+		};
+		"50455BA9C876226C4447A025" = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"6EA3D3B2955A9A25D87E8E1C" = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+				"E0251D14EEC70748C0D99CA2",
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"76A8E395EFA17D01528B0095" = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"683AE8042324B94930BA51D6" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Debug";
+			"buildSettings" = {
+				"SDKROOT" = "iphoneos";
+				"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+				"TARGETED_DEVICE_FAMILY" = "1";
+				"PRODUCT_NAME" = "WristDeck-iOS";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "dev.krtx.wristdeck.ios";
+				"INFOPLIST_FILE" = "Config/iPhone-Info.plist";
+				"INFOPLIST_KEY_CFBundleDisplayName" = "WristDeck";
+				"INFOPLIST_KEY_UILaunchScreen_Generation" = "YES";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation" = "YES";
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations" = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				"LD_RUNPATH_SEARCH_PATHS" = "$(inherited) @executable_path/Frameworks";
+			};
+		};
+		"03F527F4D1B1EA6059BA9F5E" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Release";
+			"buildSettings" = {
+				"SDKROOT" = "iphoneos";
+				"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+				"TARGETED_DEVICE_FAMILY" = "1";
+				"PRODUCT_NAME" = "WristDeck-iOS";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "dev.krtx.wristdeck.ios";
+				"INFOPLIST_FILE" = "Config/iPhone-Info.plist";
+				"INFOPLIST_KEY_CFBundleDisplayName" = "WristDeck";
+				"INFOPLIST_KEY_UILaunchScreen_Generation" = "YES";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation" = "YES";
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations" = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				"LD_RUNPATH_SEARCH_PATHS" = "$(inherited) @executable_path/Frameworks";
+			};
+		};
+		"5A9A8925BD36CEDDE651FFD3" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = (
+				"683AE8042324B94930BA51D6",
+				"03F527F4D1B1EA6059BA9F5E",
+			);
+			"defaultConfigurationIsVisible" = "0";
+			"defaultConfigurationName" = "Release";
+		};
+		"9109CB42118D4AD4D39A2E8C" = {
+			"isa" = "PBXNativeTarget";
+			"name" = "WristDeckiPhone";
+			"productName" = "WristDeckiPhone";
+			"productType" = "com.apple.product-type.application";
+			"productReference" = "BD9E9CD632BD6E61943540DB";
+			"buildConfigurationList" = "5A9A8925BD36CEDDE651FFD3";
+			"buildPhases" = (
+				"50455BA9C876226C4447A025",
+				"6EA3D3B2955A9A25D87E8E1C",
+				"76A8E395EFA17D01528B0095",
+				"269605D45C104F12CBCDC8FB",
+			);
+			"buildRules" = (
+			);
+			"dependencies" = (
+				"2254342BECCEAFBD04538E0A",
+			);
+			"fileSystemSynchronizedGroups" = (
+				"EA1B39B9EC1E0969521BC7DB",
+				"0509FDAF656C6AED6F60F75F",
+			);
+			"packageProductDependencies" = (
+				"8BE638D43B4211A43DC99BA2",
+			);
+		};
+		"49108901BA9D37D35762520D" = {
+			"isa" = "PBXGroup";
+			"name" = "Products";
+			"children" = (
+				"9A2E770F0C8DD25DF8E842EC",
+				"DFD0455F184CC399BD22B31D",
+				"BD9E9CD632BD6E61943540DB",
+			);
+			"sourceTree" = "<group>";
+		};
+		"CD842F8ACDA6DB0F9356BED2" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"0509FDAF656C6AED6F60F75F",
+				"5921BB7C0C6D687EEA592404",
+				"02DE9BF4D26E8A2AAE5E3474",
+				"EA1B39B9EC1E0969521BC7DB",
+				"49108901BA9D37D35762520D",
+			);
+			"sourceTree" = "<group>";
+		};
+		"68A10BE23B3E9CC681849153" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Debug";
+			"buildSettings" = {
+				"SWIFT_VERSION" = "5.0";
+				"MARKETING_VERSION" = "1.0";
+				"CURRENT_PROJECT_VERSION" = "1";
+				"DEVELOPMENT_TEAM" = "";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+				"CLANG_ENABLE_MODULES" = "YES";
+				"ALWAYS_SEARCH_USER_PATHS" = "NO";
+				"SWIFT_EMIT_LOC_STRINGS" = "NO";
+				"MACOSX_DEPLOYMENT_TARGET" = "15.0";
+				"IPHONEOS_DEPLOYMENT_TARGET" = "18.0";
+				"WATCHOS_DEPLOYMENT_TARGET" = "11.0";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"ASSETCATALOG_COMPILER_APPICON_NAME" = "AppIcon";
+				"ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME" = "AccentColor";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG";
+				"ONLY_ACTIVE_ARCH" = "YES";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf";
+				"ENABLE_TESTABILITY" = "YES";
+				"GCC_OPTIMIZATION_LEVEL" = "0";
+			};
+		};
+		"67495F4C826BA5CAE64E19E1" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Release";
+			"buildSettings" = {
+				"SWIFT_VERSION" = "5.0";
+				"MARKETING_VERSION" = "1.0";
+				"CURRENT_PROJECT_VERSION" = "1";
+				"DEVELOPMENT_TEAM" = "";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+				"CLANG_ENABLE_MODULES" = "YES";
+				"ALWAYS_SEARCH_USER_PATHS" = "NO";
+				"SWIFT_EMIT_LOC_STRINGS" = "NO";
+				"MACOSX_DEPLOYMENT_TARGET" = "15.0";
+				"IPHONEOS_DEPLOYMENT_TARGET" = "18.0";
+				"WATCHOS_DEPLOYMENT_TARGET" = "11.0";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"ASSETCATALOG_COMPILER_APPICON_NAME" = "AppIcon";
+				"ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME" = "AccentColor";
+				"SWIFT_COMPILATION_MODE" = "wholemodule";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf-with-dsym";
+			};
+		};
+		"CF0B8A87AE22216BFE388655" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = (
+				"68A10BE23B3E9CC681849153",
+				"67495F4C826BA5CAE64E19E1",
+			);
+			"defaultConfigurationIsVisible" = "0";
+			"defaultConfigurationName" = "Release";
+		};
+		"46F86FAA6BBF9AC94A7E4595" = {
+			"isa" = "PBXProject";
+			"attributes" = {
+				"BuildIndependentTargetsInParallel" = "1";
+				"LastUpgradeCheck" = "2700";
+			};
+			"buildConfigurationList" = "CF0B8A87AE22216BFE388655";
+			"developmentRegion" = "en";
+			"hasScannedForEncodings" = "0";
+			"knownRegions" = (
+				"en",
+				"Base",
+			);
+			"mainGroup" = "CD842F8ACDA6DB0F9356BED2";
+			"packageReferences" = (
+				"A46A1BCE0B67C45BEC8F435B",
+			);
+			"preferredProjectObjectVersion" = "77";
+			"productRefGroup" = "49108901BA9D37D35762520D";
+			"projectDirPath" = "";
+			"projectRoot" = "";
+			"targets" = (
+				"A0957362653F6409B60D18B5",
+				"866C937017F9E72B38C02DBE",
+				"9109CB42118D4AD4D39A2E8C",
+			);
+		};
+	};
+	"rootObject" = "46F86FAA6BBF9AC94A7E4595";
+}

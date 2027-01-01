@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>WKApplication</key><true/>
+<key>WKBackgroundModes</key><array><string>workout-processing</string></array>
+<key>NSHealthUpdateUsageDescription</key><string>Keep Motion Running starts a workout session so wrist control continues when the screen dims. WristDeck saves nothing to Health.</string>
+<key>NSHealthShareUsageDescription</key><string>WristDeck does not read your health data.</string>
+<key>NSMotionUsageDescription</key><string>WristDeck uses wrist motion to move the pointer and recognise gestures on your paired Mac.</string>
+</dict></plist>

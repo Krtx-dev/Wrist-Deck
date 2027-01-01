@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>NSBonjourServices</key><array><string>_wristdeck._tcp</string></array>
+<key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+<key>NSLocalNetworkUsageDescription</key><string>WristDeck listens on your local network so your iPhone and Apple Watch can control this Mac.</string>
+<key>NSMotionUsageDescription</key><string>WristDeck reads head movement from supported AirPods to recognise nods, shakes and tilts. Motion stays on this Mac.</string>
+<key>NSAppleEventsUsageDescription</key><string>WristDeck controls playback and reads the current track from the media app you choose.</string>
+</dict></plist>

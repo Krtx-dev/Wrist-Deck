@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>NSBonjourServices</key><array><string>_wristdeck._tcp</string></array>
+<key>NSLocalNetworkUsageDescription</key><string>WristDeck finds and controls your Mac over the local network.</string>
+<key>NSFaceIDUsageDescription</key><string>Face ID makes sure only you can control your Mac from this iPhone.</string>
+<key>NSMotionUsageDescription</key><string>WristDeck uses iPhone and AirPods motion to move the pointer and recognise gestures. Motion is sent only to your paired Mac.</string>
+</dict></plist>
